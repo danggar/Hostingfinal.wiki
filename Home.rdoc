@@ -1,0 +1,20 @@
+=  ¿Qué es el Hosting?
+
+Imagina que tu sitio web es una casa. Para construirla, necesitas un terreno sólido, seguro y confiable. Ese terreno es el hosting. Sin un buen hosting, tu sitio podría ser inestable y difícil de encontrar.
+
+El hosting es el servicio que proporciona el espacio donde vive tu sitio web en Internet. Tal como una casa necesita tierra para existir, una página web necesita hosting para estar disponible en línea. Hay diferentes tipos de hosting, cada uno diseñado para distintas necesidades.
+
+== Tipos de Hosting
+* Hosting Compartido: Similar a compartir un apartamento con varias personas. Es económico, pero los recursos son limitados.
+![pexels-curtis-adams-1694007-3571200](https://github.com/user-attachments/assets/6b285120-5717-47ad-9266-8a69660136bc)
+* Hosting VPS: Es como rentar un piso privado dentro de un edificio. Tienes más espacio y control.
+![pexels-matreding-11363694 (2)](https://github.com/user-attachments/assets/9a8731ca-1413-468f-97bb-ea3d0a9c0b34)
+* Hosting Dedicado: Como ser dueño de una casa completa. Tienes total control, máximo rendimiento y seguridad.
+![house-6095214_1280](https://github.com/user-attachments/assets/dd73df20-15b1-4732-8366-37fbc3e141e0)
+Elegir el hosting adecuado afecta la velocidad, seguridad y desempeño de tu página web. Un hosting lento o inestable puede hacer que los usuarios abandonen tu sitio.
+
+![hosting-diagram](https://github
+![server-network](https://github.com/user-attachments/assets/fe804768-ff71-482a-8ced-ebfca8951aa9)
+.com/user-attachments/assets/4312e542-93f1-4521-bb0c-d9a8daae23d1)
+
+https://www.youtube.com/watch?v=f42KUjfyOFs&source_ve_path=Mjg2NjY
